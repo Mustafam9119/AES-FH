@@ -1,0 +1,10 @@
+AES Hydrant Coverage (Rust edition) uses these open-source Rust libraries. Each is used under the licence shown.
+
+regex          MIT or Apache-2.0   https://github.com/rust-lang/regex
+libm           MIT or Apache-2.0   https://github.com/rust-lang/libm (port of musl libm / FreeBSD msun)
+lopdf          MIT                 https://github.com/J-F-Liu/lopdf
+  and the libraries lopdf depends on (flate2, miniz_oxide, nom, aes, cbc, md-5, sha2, encoding_rs, indexmap, log,
+  thiserror, weezl, rangemap and others), each MIT, Apache-2.0, Zlib or BSD licensed; the full list is in Cargo.lock.
+
+The DWG reader is AES's own code, written from the Open Design Alliance "Open Design Specification for .dwg files" (v5.4.1).
+No third-party DWG library is used.

@@ -1,0 +1,10 @@
+[package]
+name = "hydcore"
+version = "1.0.0"
+edition = "2021"
+description = "AES Hydrant Coverage engine: DWG/DXF reading, wall and door detection, AS 2419.1 hose and stream coverage"
+
+[dependencies]
+regex = { version = "1", default-features = false, features = ["std", "unicode-case", "unicode-perl", "perf"] }
+libm = "0.2"
+lopdf = { version = "0.47", default-features = false }
